@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Regal Legacy — Official Support | Sidra Games</title>
+  <meta name="description" content="Official player support, FAQ, subscription help, and contact information for Regal Legacy by Sidra Games." />
+  <style>
+    :root {
+      --bg: #0e111b;
+      --surface: #171c2b;
+      --surface-alt: #1f263a;
+      --gold: #d8b25c;
+      --gold-soft: rgba(216, 178, 92, 0.16);
+      --text: #f3efe6;
+      --muted: #b4bacb;
+      --border: rgba(216, 178, 92, 0.25);
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: radial-gradient(circle at top, #1d243b 0%, var(--bg) 55%);
+      color: var(--text);
+      line-height: 1.65;
+      min-height: 100vh;
+    }
+    .container {
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 40px 20px 64px;
+    }
+    header {
+      text-align: center;
+      padding: 36px 24px;
+      background: linear-gradient(160deg, rgba(216,178,92,0.12), rgba(23,28,43,0.92));
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      margin-bottom: 28px;
+    }
+    .badge {
+      display: inline-block;
+      font-size: 12px;
+      letter-spacing: 1.6px;
+      text-transform: uppercase;
+      color: var(--gold);
+      background: var(--gold-soft);
+      border: 1px solid var(--border);
+      padding: 5px 14px;
+      border-radius: 999px;
+      margin-bottom: 14px;
+      font-weight: 600;
+    }
+    h1 {
+      font-size: clamp(28px, 5vw, 42px);
+      letter-spacing: 0.4px;
+      margin-bottom: 10px;
+      color: #fffaf0;
+    }
+    .subtitle {
+      color: var(--muted);
+      max-width: 600px;
+      margin: 0 auto 24px;
+      font-size: 16px;
+    }
+    .cta-btn {
+      display: inline-block;
+      background: linear-gradient(135deg, #e5c470, #c2953a);
+      color: #14110a;
+      text-decoration: none;
+      font-weight: 700;
+      padding: 13px 26px;
+      border-radius: 12px;
+      font-size: 15px;
+      transition: transform 0.15s ease, filter 0.15s ease;
+    }
+    .cta-btn:hover { transform: translateY(-1px); filter: brightness(1.06); }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 26px;
+      margin-bottom: 20px;
+    }
+    h2 {
+      font-size: 20px;
+      color: var(--gold);
+      margin-bottom: 14px;
+    }
+    p { color: var(--muted); margin-bottom: 12px; }
+    p:last-child { margin-bottom: 0; }
+    .contact-box {
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 16px 18px;
+      margin: 14px 0;
+    }
+    .contact-email {
+      color: #fff;
+      font-weight: 700;
+      font-size: 17px;
+      text-decoration: none;
+      word-break: break-all;
+    }
+    .contact-email:hover { color: var(--gold); }
+    ul {
+      padding-left: 20px;
+      color: var(--muted);
+      margin-top: 8px;
+    }
+    li { margin-bottom: 6px; }
+    details {
+      background: var(--surface-alt);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      border-radius: 12px;
+      padding: 14px 16px;
+      margin-bottom: 10px;
+    }
+    details:last-child { margin-bottom: 0; }
+    summary {
+      cursor: pointer;
+      font-weight: 600;
+      color: var(--text);
+      list-style: none;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    summary::after {
+      content: "+";
+      color: var(--gold);
+      font-size: 20px;
+      font-weight: 400;
+    }
+    details[open] summary::after { content: "−"; }
+    details p {
+      margin-top: 10px;
+      font-size: 14.5px;
+    }
+    footer {
+      text-align: center;
+      margin-top: 32px;
+      padding-top: 20px;
+      border-top: 1px solid rgba(255, 255, 255, 0.1);
+      color: var(--muted);
+      font-size: 14px;
+    }
+    .links {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 18px;
+      margin-bottom: 12px;
+    }
+    .links a {
+      color: var(--gold);
+      text-decoration: none;
+      font-weight: 500;
+    }
+    .links a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <header>
+      <div class="badge">Sidra Games • Official Support</div>
+      <h1>Regal Legacy</h1>
+      <p class="subtitle">
+        Need help with your medieval museum empire, purchases, VIP membership, or account?
+        Our team is here to assist you.
+      </p>
+      <a class="cta-btn" href="mailto:BURAYA_DESTEK_EPOSTAN@gmail.com?subject=Regal%20Legacy%20Support">
+        Contact Support
+      </a>
+    </header>
+
+    <section class="card">
+      <h2>Contact Us</h2>
+      <p>
+        For technical issues, bug reports, purchase questions, or feedback, please email our support team directly.
+        We typically respond within <strong>24–48 business hours</strong>.
+      </p>
+      <div class="contact-box">
+        <div>Email: <a class="contact-email" href="mailto:BURAYA_DESTEK_EPOSTAN@gmail.com">BURAYA_DESTEK_EPOSTAN@gmail.com</a></div>
+      </div>
+      <p>To help us resolve your issue faster, please include:</p>
+      <ul>
+        <li>Your device model (e.g., iPhone 15 Pro, iPad Air) and iOS version</li>
+        <li>A brief description of the issue and any screenshots if available</li>
+        <li>Your registered account email (if signed in)</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>Frequently Asked Questions</h2>
+
+      <details open>
+        <summary>How do I restore my No Ads or VIP purchase?</summary>
+        <p>
+          Open <strong>Regal Legacy</strong>, go to the in-game <strong>Shop</strong> or <strong>Settings</strong> menu,
+          and tap <strong>Restore Purchases</strong> while signed in with the same Apple Account used for the original purchase.
+        </p>
+      </details>
+
+      <details>
+        <summary>How do I manage or cancel my Royal Patron VIP subscription?</summary>
+        <p>
+          Subscriptions are managed directly through Apple. On your iPhone or iPad, open the
+          <strong>Settings</strong> app &rarr; tap your <strong>Apple Account (Name)</strong> &rarr;
+          <strong>Subscriptions</strong> &rarr; select <strong>Regal Legacy</strong> to change or cancel your plan at any time.
+        </p>
+      </details>
+
+      <details>
+        <summary>How do I delete my account and associated data?</summary>
+        <p>
+          You can permanently delete your account directly inside the game via
+          <strong>Settings &rarr; Delete Account</strong>. You may also request data deletion by emailing
+          <strong>BURAYA_DESTEK_EPOSTAN@gmail.com</strong> from your registered email address.
+        </p>
+      </details>
+
+      <details>
+        <summary>I found a bug or have a feature suggestion!</summary>
+        <p>
+          We love hearing from our curators! Send us an email with the steps to reproduce the issue or your ideas
+          for future museum exhibits, and our development team will review it.
+        </p>
+      </details>
+    </section>
+
+    <footer>
+      <div class="links">
+        <a href="https://sidragames.github.io/privacy-policy/">Privacy Policy</a>
+        <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener">Terms of Use (EULA)</a>
+      </div>
+      <div>&copy; 2026 Sidra Games. All rights reserved.</div>
+    </footer>
+  </main>
+</body>
+</html>
